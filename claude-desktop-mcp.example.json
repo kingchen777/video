@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "clipforge": {
+      "command": "npx",
+      "args": ["-y", "--package", "https://github.com/xixihhhh/clipforge/releases/download/v0.12.0/clipforge-mcp-0.2.0.tgz", "clipforge-mcp"],
+      "env": {
+        "CLIPFORGE_BASE_URL": "http://localhost:3000",
+        "CLIPFORGE_LLM_BASE_URL": "https://api.atlascloud.ai/v1",
+        "CLIPFORGE_LLM_API_KEY": "在这里填你的 key",
+        "CLIPFORGE_LLM_MODEL": "deepseek-ai/deepseek-v4-pro"
+      }
+    },
+    "ffmpeg-skill": {
+      "command": "npx",
+      "args": ["-y", "ffmpeg-skill", "mcp"]
+    }
+  }
+}
