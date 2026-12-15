@@ -1,9 +1,9 @@
 # 小米（Xiaomi）广告视频素材库
 
-为 Facebook 商品视频广告积累参考素材。第一批于 2026-12-14 采集，来源是 Meta 广告资料库（公开网页，未登录）。
+为商品视频广告积累参考素材。Facebook 部分 2026-12-14 采集，来源是 Meta 广告资料库（公开网页，未登录）；TikTok 部分 2026-12-15 采集，来源是 TikTok 创意中心 Top Ads（登录后）。
 
 - 完整清单：[facebook_ads.csv](facebook_ads.csv)（37 条，可直接用 Excel 或 Google Sheets 打开）。每条都有广告资料库链接、投放时间、时长、开头 Hook、卖点、CTA、风格标签和拆解。
-- TikTok 部分：见 [tiktok.md](tiktok.md)。这次没能自动采集，里面写了原因和手动补采的方法。
+- TikTok 部分：[tiktok_ads.csv](tiktok_ads.csv)（71 条，编号 TT001–TT071），采集方法、字段说明和 TikTok 上的规律见 [tiktok.md](tiktok.md)。
 - 版权说明：库里只存链接和文字拆解，不下载、不转存原视频。要看画面，点链接到广告资料库里播放。
 
 ## 怎么选的
@@ -48,6 +48,5 @@
 
 ## 下一步可以补的
 
-- TikTok 素材：需要在你自己的电脑上登录 TikTok 创意中心后补采，方法见 [tiktok.md](tiktok.md)。
 - 等 meta-ads-library MCP 装好后，可以用它按国家或品类批量拉数据，补充本表。
 - 可以按你要卖的具体商品，单独做一份同类竞品素材表。
